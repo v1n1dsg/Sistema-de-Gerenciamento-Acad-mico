@@ -1,4 +1,3 @@
-# Sistema-de-Gerenciamento-Acad-mico
 # Sistema de Gerenciamento Acadêmico
 
 ## Descrição
@@ -20,10 +19,13 @@ Projeto desenvolvido em Python para gerenciamento simples de estudantes, permiti
 ## Estrutura do Projeto
 
 projeto_academico/
-│
+
 ├── main.py
+
 ├── funcoes.py
+
 ├── testes.py
+
 └── README.md
 
 ---
